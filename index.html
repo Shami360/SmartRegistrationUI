@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizontal Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-wrapper">
+    <div class="container" id="mainContainer">
+        <div class="header">
+            <h2>Account Registration</h2>
+            <p>Please fill in your details below</p>
+        </div>
+        
+        <form id="regForm">
+            <div class="form-row">
+                <div class="form-group" id="group-fname">
+                    <label for="fname">First Name</label>
+                    <input type="text" id="fname" placeholder="Enter Your First Name">
+                </div>
+                <div class="form-group">
+                    <label for="lname">Last Name</label>
+                    <input type="text" id="lname" placeholder="Enter Your Last Name">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="surname">Surname / Family Name</label>
+                    <input type="text" id="surname" placeholder="Enter Your Surname">
+                </div>
+                <div class="form-group" id="group-email">
+                    <label for="email">Email Address</label>
+                    <input type="text" id="email" placeholder="example@gmail.com>">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group" id="group-pass">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Pass must have 1 uppercase and 1 special char.">
+                </div>
+                <div class="form-group" id="group-cpass">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group" id="group-gender" style="min-width: 50%;">
+                    <label>Gender</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="Male" id="male"> Male
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="Female" id="female"> Female
+                        </label>
+                    </div>
+                </div>
+                <div class="form-group" id="group-country">
+                    <label for="country">Country</label>
+                    <select id="country">
+                        <option value="default">Select Country</option>
+                        <option value="Pakistan">Pakistan</option>
+                        <option value="USA">United States</option>
+                        <option value="UK">United Kingdom</option>
+                        <option value="Canada">Canada</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group checkbox-group" id="group-terms">
+                <input type="checkbox" id="terms">
+                <label for="terms">I agree to the Terms and Conditions</label>
+            </div>
+
+            <button type="submit" id="submitBtn" disabled>Register Now</button>
+        </form>
+    </div>
+
+    <div class="container" id="summary">
+        <div class="header success-header">
+            <h2>Registration Successful</h2>
+            <p>Here are your details</p>
+        </div>
+        <div id="summaryContent" class="summary-details"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
